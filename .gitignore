@@ -7,14 +7,6 @@
 .env.production.local
 .env*.local
 
-# Database Files
-*.db
-*.sqlite
-*.sqlite3
-sql_runner.db
-backend/sql_runner.db
-backend/data/*.db
-
 # Byte-compiled / optimized / DLL files
 __pycache__/
 
